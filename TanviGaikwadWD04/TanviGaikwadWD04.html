@@ -1,0 +1,78 @@
+<!-- Apply internal, external, and inline CSS to style a web page with headings and tables.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Example</title>
+    <link rel="stylesheet" href="TanviGaikwadWD4Style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            color: darkblue;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px auto;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+    </style>
+</head>
+<body>
+<!-- Heading -->
+    <h1>Student Information</h1>
+
+    <!-- Table -->
+    <table>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Grade</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>John</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Mary</td>
+            <td>B</td>
+        </tr>
+    </table>
+
+    <!-- Inline CSS example -->
+    <h2 style="color: green; font-family: Verdana; text-align: center;">
+        Inline Styled Heading
+    </h2>
+
+    <h2 class="external">External CSS Styled Table</h2>
+<table class="external">
+    <tr>
+        <th>Subject</th>
+        <th>Marks</th>
+    </tr>
+    <tr>
+        <td>Math</td>
+        <td>95</td>
+    </tr>
+    <tr>
+        <td>Science</td>
+        <td>90</td>
+    </tr>
+</table>
+</body>
